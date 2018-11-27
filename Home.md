@@ -10,3 +10,6 @@ An **intelligent virtual assistant** is a conversational, computer-generated cha
 The following sub-page aims at defining use vases for IVAs.
 
 [Use Cases](https://github.com/w3c/voiceinteraction/wiki/Use-Cases)
+
+## Some ideas about a JSON format for semantic results
+[JSON Semantic Results](https://github.com/w3c/voiceinteraction/wiki/JSON-Semantic-Results)
